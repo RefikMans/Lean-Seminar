@@ -1,0 +1,9 @@
+name = "LeanSeminar"
+
+# Reuse physlib's already-downloaded dependencies (mathlib etc.) instead of
+# cloning a second copy into ./.lake/packages.
+packagesDir = "physlib/.lake/packages"
+
+[[require]]
+name = "Physlib"
+path = "physlib"
